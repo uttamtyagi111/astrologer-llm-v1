@@ -1,0 +1,16 @@
+torch>=2.1.0
+transformers>=4.35.0
+datasets>=2.12.0
+accelerate>=0.21.0
+peft>=0.4.0
+bitsandbytes>=0.41.0
+sentence-transformers>=2.2.2
+chromadb>=0.4.0
+faiss-cpu   # or faiss-gpu if available
+fastapi
+uvicorn[standard]
+python-dotenv
+swisseph     # or pyswisseph (depending on OS packaging)
+pandas
+tqdm
+ujson
